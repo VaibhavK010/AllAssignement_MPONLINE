@@ -8,9 +8,9 @@ A collection of AI & Machine Learning assignments completed during the **AI & ML
 
 **Author:** Vaibhav
 
-**Registration Number:** 23BCE10641
+**Registration Number:** 23BCE11814
 
-**Application Number:** IN26011052
+**Application Number:** IN26010758
 
 **Batch:** 2B
 
