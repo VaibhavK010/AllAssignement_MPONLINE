@@ -217,18 +217,10 @@ Run the notebook or Python application according to the project's README.
 
 ---
 
-# 📜 License
 
-This repository has been developed for **educational purposes** as part of the **AI & ML Internship (MPONLINE)**.
-
-You are welcome to explore the projects for learning and reference. Please do not submit this work as your own for academic evaluations.
-
----
 
 <div align="center">
 
-### ⭐ If you found this repository interesting, consider giving it a star!
 
-Made with ❤️ using Python, Machine Learning, and Deep Learning.
 
 </div>
