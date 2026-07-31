@@ -1,0 +1,54 @@
+Cancer Classification/brain-tumor-mri-dataset/
+car price prediction/vehicle-dataset-from-cardekho/
+Movie-Recommendation-System/movies.csv
+Movie-Recommendation-System/ratings.csv
+Rag Chatbot /data/
+
+anaconda_projects/
+.ipynb_checkpoints/
+.virtual_documents/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+venv/
+.venv/
+env/
+.env/
+.conda/
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+*.pkl
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.savedmodel/
+
+*.log
+cartpole/logs/
+lunar lander/logs/
+
+*.bak
+*.tmp
+Thumbs.db
